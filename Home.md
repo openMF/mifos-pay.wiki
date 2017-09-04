@@ -11,3 +11,11 @@ This page lists the documentation, android studio setup, use cases and other det
 4. [Issue tracker guidelines](https://github.com/openMF/mobile-wallet/blob/master/CONTRIBUTING.md)  
 
 5. [Pull request guidelines](https://github.com/openMF/mobile-wallet/blob/master/CONTRIBUTING.md)  
+
+## Documentation
+
+* [Architecture](https://github.com/openMF/mobile-wallet/wiki/Architecture)  
+
+* [Fineract backend](https://github.com/openMF/mobile-wallet/wiki/Fineract-backend)  
+
+* [Use Cases](https://github.com/openMF/mobile-wallet/wiki/Use-Cases)  
