@@ -6,7 +6,8 @@
 4. Browse to the directory where you cloned mobile-wallet repo and click OK.
 5. Let Android studio import the project
 
-You will see an error in gradle build related to missing RblClientIdProp and RblClientSecretProp
+  You will see an error in gradle build related to missing RblClientIdProp and RblClientSecretProp
 
 6. Add RblClientIdProp and RblClientSecretProp as environment variables with any value
+
 7. Sync the project again in Android studio
