@@ -20,7 +20,7 @@ _ResponseValues_ - List of accounts
 _RequestValues_ - vpa/externalId of the client   
 _ResponseValues_ - List of search results
 
-* [TransferFunds](https://github.com/openMF/mobile-wallet/blob/master/core/src/main/java/org/mifos/mobilewallet/core/domain/usecase/TransferFunds.java) - Makes a funds transfer between the two wallet accounts using third party transfer from self service apis
+* [TransferFunds](https://github.com/openMF/mobile-wallet/blob/master/core/src/main/java/org/mifos/mobilewallet/core/domain/usecase/TransferFunds.java) - Makes a funds transfer between the two wallet accounts using third party transfer from self service apis.    
 _RequestValues_ - fromClientId, toClientId, amount
 
 * [FetchAccountTransactions](https://github.com/openMF/mobile-wallet/blob/master/core/src/main/java/org/mifos/mobilewallet/core/domain/usecase/FetchAccountTransactions.java) - Fetches the recent transactions for the account  
