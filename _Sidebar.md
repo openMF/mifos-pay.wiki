@@ -1,4 +1,4 @@
 ## Demo credentials
 
 * **username**: mifospay
-* **password**: password
+* **password**: password1
