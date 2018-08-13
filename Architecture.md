@@ -17,9 +17,14 @@ This module contains -
 
 ### mifospay
 
-mifospay module is a consumer facing wallet app and a reference implementation of the use cases available in the core library module.
+mifospay module is both merchant and consumer facing wallet app and a reference implementation of the use cases available 
+in the core library module. In addition to that, there are some use cases which are based on UPI SDK. 
+Currently, UPI use cases are not functional because of non-availability of UPI SDK. 
+
 
 ### app (PixiePay)
 
 app module contains the PixiePay app which is an India specific merchant wallet and payment collection app based on top of UPI and other payment settlement capabilities like Aadhar Pay and payment gateways.
 This module has its own data layer that interacts with RBL Bank for actual banking APIs alongside the Fineract backend from the core library module.
+
+Note: The module `app` (PixiePay) has been moved to another repository.
