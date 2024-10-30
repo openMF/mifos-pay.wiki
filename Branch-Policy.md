@@ -1,6 +1,8 @@
 We have the following branches :
 
-***dev** All the contributions should be pushed to this branch. If you're making a contribution, you are supposed to make a pull request to dev. Please make sure it passes a build check on Travis.
+* **dev**
+
+All the contributions should be pushed to this branch. If you're making a contribution, you are supposed to make a pull request to dev. Please make sure it passes a build check on Travis.
 
   It is advisable to clone only the development branch using the following command:
 
@@ -10,6 +12,6 @@ We have the following branches :
 
   `git clone -b dev --single-branch https://github.com/username/mobile-wallet.git`* * * > 
 
-***master** The master branch contains all the stable and bug-free working code. The development branch once complete will be merged with this branch.
+* **master**
 
-********
+The master branch contains all the stable and bug-free working code. The development branch once complete will be merged with this branch.
