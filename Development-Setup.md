@@ -53,4 +53,4 @@ In MacOS, Windows or Linux, you should run the following commands before opening
 
 `./gradlew updateProdReleaseBadging to update the badging for the project.`
 
-Or Run the ci-prebuild.sh or ci-prebuild.bat script to run all the above commands in one go.
+Or Run the `ci-prebuild.sh` or `ci-prebuild.bat` script to run all the above commands in one go.
