@@ -1,6 +1,7 @@
 ## Demo credentials
 
-* **Fineract Instance**: demo.mifos.io
-* **username**: demoUser123
-* **password**: password
+* **Fineract Instance**: venus.mifos.io
+* **username**: venus
+* **password**: Venus2023#
+
 
