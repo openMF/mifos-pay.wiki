@@ -1,5 +1,5 @@
 # Credentials Generation Guide
-Mobile app development requires comprehensive credential management across multiple platforms. These credentials enable secure authentication, app signing, and service integration, serving as critical infrastructure for deployment and functionality.
+In our project, we're using different services and platforms to sign & distribute our app to users. and to that, we need different cred and keys below we've mentioned their use cases and how we're using it.
 
 ***
 ### Firebase and Google Services Credentials
