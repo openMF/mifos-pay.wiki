@@ -33,7 +33,7 @@ This file contains Firebase configuration and allows our app to communicate with
 
 ### Play Store Credentials
 **Play Console Key [PLAYSTORECREDS]**\
-This credential is required for uploading new versions, updating app details, and managing app stage directly from CI and CLI.
+This credential is required for uploading new versions, updating app details, and managing the app stage directly from CI and CLI.
 
 - How to create them
   - Go to Google Play Console
@@ -49,7 +49,7 @@ This credential is required for uploading new versions, updating app details, an
 ***
 
 ### App Signing
-In Android, a keystore is used to sign our APK (or AAB) files, ensuring that only we can release updates to our app. There are two types of keystores:
+In Android, a keystore is used to sign our APK (or AAB) files, ensuring that only we can release updates to our app. There are two types of key stores:
 
 > \[!IMPORTANT]
 > KEYSTORE_NAME - File name of the Keystore
@@ -57,8 +57,8 @@ In Android, a keystore is used to sign our APK (or AAB) files, ensuring that onl
 **Keystore Credentials (ORIGINAL_KEYSTORE, UPLOAD_KEYSTORE)**
 
 a. **Original Keystore [ORIGINAL_KEYSTORE]** \
-   This is the keystore you use to sign internal builds (such as when you're testing or building your app). It's typically used during the development 
-   cycle to ensure the integrity of your app during internal distribution. \
+   This is the Keystore we use to sign internal builds (such as when you're testing or building your app). It's typically used during the development 
+   cycle to ensure the integrity of our app during internal distribution. \
 
   - ORIGINAL_KEYSTORE_ALIAS: The alias is a unique identifier for the key inside the keystore.
   - ORIGINAL_KEYSTORE_ALIAS_PASSWORD: This is the password for the key alias.
@@ -79,14 +79,14 @@ b. **Upload Keystore [UPLOAD_KEYSTORE]** \
    This keystore is used for uploading the app to the Google Play Store. The upload keystore is specifically required when submitting your app's APK/AAB 
    to the Play Store for production releases.
 
-  - UPLOAD_KEYSTORE_ALIAS: The alias for the key we use to sign your app for Play Store release.
+  - UPLOAD_KEYSTORE_ALIAS: The alias for the key we use to sign our app for Play Store release.
   - UPLOAD_KEYSTORE_ALIAS_PASSWORD: The password for the alias.
-  - UPLOAD_KEYSTORE_FILE: The file containing the keystore used to sign your app for production.
+  - UPLOAD_KEYSTORE_FILE: The file containing the keystore used to sign our app for production.
   - UPLOAD_KEYSTORE_FILE_PASSWORD: The password for the keystore file.
 
   **Why use it?** \
     The Play Store requires that the app is signed with a secure key when it’s uploaded for public release.
-    Using a separate upload keystore allows you to securely upload to Play Store without exposing your original keystore, which you should keep safe to 
+    Using a separate upload keystore allows us to securely upload to Play Store without exposing your original keystore, which you should keep safe to 
     sign future updates.
 
   **How to create them:** \
