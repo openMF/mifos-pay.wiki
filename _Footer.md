@@ -1,4 +1,4 @@
-# Links
+# 🔗Links
 
 - Kotlin Multiplatform - https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html
 - JetBrains Toolbox - https://www.jetbrains.com/toolbox-app/
