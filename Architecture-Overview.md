@@ -77,6 +77,8 @@ Notably, the domain layer in this project _does not_ (for now) contain any use c
 ---
 
 ## UI Layer
+![architecture-4-ui-layer](https://github.com/user-attachments/assets/69239ecf-2be9-4d4c-8c90-a259912a327b)
+
 The UI layer adheres to the concept of [unidirectional data flow](https://developer.android.com/develop/ui/compose/architecture#udf) and makes use of the MVVM design pattern. Both concepts are in line what Google currently recommends as the best approach for building the UI-layer of a modern Android application and this allows us to make use of all the available tooling Google provides as part of the [Jetpack suite of libraries](https://developer.android.com/jetpack). The MVVM implementation is built around the Android [ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel) class and the UI itself is constructed using the [Jetpack Compose](https://developer.android.com/develop/ui/compose), a declarative UI framework specifically built around the unidirectional data flow approach.
 
 Each screen in the app is associated with at least the following three classes/files:
