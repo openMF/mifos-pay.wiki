@@ -1,6 +1,6 @@
 ## Prerequisites
 To Stash and Commit your changes make sure Git is installed on your machine and configured. 
-navigate to the project setup for more information [here]()
+navigate to the environment setup for more information [here](https://github.com/openMF/mobile-wallet/wiki/Set-up-an-environment#install-git)
 
 ---
 
