@@ -55,7 +55,47 @@ We recommend installing the latest stable versions for compatibility and better 
             <p>The Kotlin plugin is bundled and automatically updated with each Android Studio release.</p>
         </td>
    </tr>
+   <tr>
+        <td><a href="https://git-scm.com/downloads">Git</a></td>
+        <td>
+            <p>Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.</p>
+        </td>
+   </tr>
 </table>
+
+---
+
+## Install Git
+Before using Git in Android Studio, make sure Git is installed on your machine.
+
+Windows: Download Git from Git for Windows and install it.
+macOS: Git is usually pre-installed. If not, you can install it via Homebrew (brew install git).
+Linux: Install Git through your package manager. For example:
+```bash
+sudo apt install git  # Debian-based systems
+sudo yum install git  # Red Hat-based systems
+```
+## Configure Git
+Once Git is installed, configure it with your user information.
+Open a terminal or command prompt and run these commands:
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "your_email@example.com"
+```
+
+## Enable Git in Android Studio
+Open Android Studio and go to the Settings or Preferences (on macOS):
+
+Windows/Linux: File > Settings
+macOS: Android Studio > Preferences
+In the search bar, type Git to find the Git settings.
+
+Under Version Control -> Git, make sure Git is selected. You may need to specify the path to the Git executable if it's not automatically detected (for most installations, Android Studio will find Git).
+
+Click OK to save the settings.
+
+---
 
 ## Check your environment
 
