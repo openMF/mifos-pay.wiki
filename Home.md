@@ -93,9 +93,8 @@ We welcome contributions from the community! Please review our contribution guid
 4. Follow our commit and coding guidelines
 5. Submit a pull request
 
-## Community and Support
-- [Report Issues](https://github.com/openMF/mobile-wallet/issues)
-- [Join the Community](https://mifos.slack.com/)
+## Join Us on Slack
+Mifos boasts an active and vibrant contributor community, Please join us on [slack](https://join.slack.com/t/mifos/shared_invite/zt-2f4nr6tk3-ZJlHMi1lc0R19FFEHxdvng). Once you've joined the mifos slack community, please join the `#mobile-wallet` channel to engage with mobile-wallet development. If you encounter any difficulties joining our Slack channel, please don't hesitate to open an issue. This will allow us to assist you promptly or send you an invitation.
 
 ## License
 This project is open-source and available under Mozilla Public License Version 2.0 (MPL-2.0).
