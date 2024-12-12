@@ -89,13 +89,13 @@ Each screen in the app is associated with at least the following three classes/f
 
 The app's approach to MVVM is based around the handling of "state", "actions", and "events" and is encoded in the [BaseViewModel](core/ui/src/commonMain/kotlin/org/mifospay/core/ui/utils/BaseViewModel.kt) class.
 
-- **State:** The "state" represents the complete internal and external **total state** of the ViewModel (VM). Any and all information needed to configure the UI that is associated with the VM should be included in this state and is exposed via the `BaseViewModel.stateFlow` property as `StateFlow<S>` (where `S` represents the unique type of state associated with the VM). This state is typically a combination of state from the data layer (such as account information) and state from the UI layer (such as data entered into a text field). </br>
-  </br>
+- **State:** The "state" represents the complete internal and external **total state** of the ViewModel (VM). Any and all information needed to configure the UI that is associated with the VM should be included in this state and is exposed via the `BaseViewModel.stateFlow` property as `StateFlow<S>` (where `S` represents the unique type of state associated with the VM). This state is typically a combination of state from the data layer (such as account information) and state from the UI layer (such as data entered into a text field).
+
   There should be no additional `StateFlow` exposed from a VM that would represent some other kind of state; all state should be represented by `S`. Additionally, any internal state not directly needed by the UI but which influences the behavior of the VM should be included as well in order to keep all state managed by the VM in a single place.
 
 
-- **Actions:** The "actions" represent interactions with the VM in some way that could potentially cause an update to that total state. These can be external actions coming from the user's interaction with the UI, like click events, or internal actions coming from some asynchronous process internal to the VM itself, like the result of some suspending functions. Actions are sent by interacting directly with `BaseViewModel.actionChannel` or by using the `BaseViewModel.sendAction` and `BaseViewModel.trySendAction` helpers. All actions are then processed synchronously in a queue in the `handleAction` function. </br>
-  </br>
+- **Actions:** The "actions" represent interactions with the VM in some way that could potentially cause an update to that total state. These can be external actions coming from the user's interaction with the UI, like click events, or internal actions coming from some asynchronous process internal to the VM itself, like the result of some suspending functions. Actions are sent by interacting directly with `BaseViewModel.actionChannel` or by using the `BaseViewModel.sendAction` and `BaseViewModel.trySendAction` helpers. All actions are then processed synchronously in a queue in the `handleAction` function.
+
   It is worth emphasizing that state should never be updated inside a coroutine in a VM; all asynchronous work that results in a state update should do so by posting an internal action. This ensures that the only place that state changes can occur is synchronously inside the `handleAction` function. This makes the process of finding and reasoning about state changes easier and simplifies debugging.
   
 
@@ -300,13 +300,19 @@ These rules can lead to some notable differences in how certain dialogs are hand
 
 The following shows off the basic structure of a composable `...Screen` implementation. Note that:
 
-- The VM is "injected" using the `koinViewModel()` helper function. This will correctly create, cache, and scope the VM in production code while making it easier to pass in mock/fake implementations in test code. </br></br>
-- An `onNavigateToNextScreen` function is also passed in, which can be called to trigger a navigation via a call to a [NavController](https://developer.android.com/reference/androidx/navigation/NavController) in the outer layers of the navigation graph. Passing in a function rather than the `NavController` itself decouples the screen code from the navigation framework and greatly simplifies the testing of screens.</br></br>
-- The VM "state" is consumed using `viewModel.stateFlow.collectAsStateWithLifecycle()`. This will cause the composable to "recompose" and update whenever updates are pushed to the `viewModel.stateFlow`.</br></br>
-- The VM "events" are consumed using an [EventsEffect](core/ui/src/commonMain/kotlin/org/mifospay/core/ui/utils/EventsEffect.kt) and demonstrate how the `onNavigateToNextScreen` may be triggered.</br></br>
-- The current state of the text, switch, and button are hoisted to the VM and pulled out from the `state`. User interactions with the switch and button result in "actions" being sent to the VM using `viewModel.trySendAction`.</br></br>
+- The VM is "injected" using the `koinViewModel()` helper function. This will correctly create, cache, and scope the VM in production code while making it easier to pass in mock/fake implementations in test code. 
+
+- An `onNavigateToNextScreen` function is also passed in, which can be called to trigger a navigation via a call to a [NavController](https://developer.android.com/reference/androidx/navigation/NavController) in the outer layers of the navigation graph. Passing in a function rather than the `NavController` itself decouples the screen code from the navigation framework and greatly simplifies the testing of screens.
+
+- The VM "state" is consumed using `viewModel.stateFlow.collectAsStateWithLifecycle()`. This will cause the composable to "recompose" and update whenever updates are pushed to the `viewModel.stateFlow`.
+
+- The VM "events" are consumed using an [EventsEffect](core/ui/src/commonMain/kotlin/org/mifospay/core/ui/utils/EventsEffect.kt) and demonstrate how the `onNavigateToNextScreen` may be triggered.
+
+- The current state of the text, switch, and button are hoisted to the VM and pulled out from the `state`. User interactions with the switch and button result in "actions" being sent to the VM using `viewModel.trySendAction`.
+
 - Reusable components (`MifosLoadingDialog`, `MifosScaffold`, and `MifosButton`) are used where possible in order to build the screen using the correct theming and reduce code duplication. 
-  When this is not possible (such as when rending the `Text` composable) all colors and styles are pulled from the MifosTheme object.</br></br>
+  When this is not possible (such as when rending the `Text` composable) all colors and styles are pulled from the MifosTheme object.
+
 
 <details>
 <summary>Show example</summary>
