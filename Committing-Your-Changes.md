@@ -24,7 +24,7 @@ Or Use the all-in-one script for convenience: `./ci-prebuild.sh` or `ci-prebuild
 
 ---
 
-### Commit Your Changes
+## Commit Your Changes
 Stash and Commit your changes with a meaningful commit message that describes the purpose of your changes:
 
 - Go to the Version Control window (View > Tool Windows > Commit).
@@ -33,7 +33,7 @@ Stash and Commit your changes with a meaningful commit message that describes th
 - Add a commit message describing your changes.
 - Click Commit (or press Ctrl+K on Windows/Linux or Cmd+K on macOS).
 
-### Push Your Changes
+## Push Your Changes
 If you want to push your changes to a remote Git repository (e.g., GitHub, GitLab), you need to set up a remote URL.
 
 - Go to VCS > Git > Push (or press Ctrl+Shift+K on Windows/Linux, Cmd+Shift+K on macOS).
