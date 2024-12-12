@@ -11,14 +11,15 @@ Before opening a Pull Request or committing your changes, make sure to run these
 > We've integrated git hooks🪝 in our project for checking the code quality when committing or pushing your changes and if you get any errors then it doesn't allow you to commit or push your changes.
 
 
-| Command                              | Purpose                      | What It Checks                                                                                               | Potential Issues It Catches                                                                                   |
-|--------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
-| `./gradlew check -p build-logic`     | Validate Build Configuration | - Checks build script integrity<br>- Verifies build logic configuration                                      | - Build script syntax errors<br>- Misconfigured build parameters<br>- Gradle plugin compatibility             |
-| `./gradlew spotlessApply`            | Code Formatting              | - Enforces consistent code style<br>- Automatically formats code                                             | - Inconsistent indentation<br>- Incorrect bracing<br>- Whitespace irregularities<br>- Line length violations  |
-| `./gradlew dependencyGuardBaseline`  | Dependency Management        | - Tracks and validates project dependencies<br>- Prevents unexpected dependency changes                      | - Conflicting library versions<br>- Unauthorized dependency additions<br>- Potential security vulnerabilities |
-| `./gradlew detekt`                   | Static Code Analysis         | - Performs advanced code quality checks<br>- Identifies potential code smells<br>- Enforces coding standards | - Complex code structures<br>- Potential bugs<br>- Performance issues<br>- Coding standard violations         |
-| `./gradlew build`                    | Complete Build Process       | - Compiles entire project<br>- Runs all configured checks and tests                                          | - Compilation errors<br>- Unresolved dependencies<br>- Build configuration issues                             |
-| `./gradlew updateProdReleaseBadging` | App Badging Update           | - Updates application icon and metadata<br>- Ensures consistent app presentation                             | - Outdated app icons<br>- Metadata inconsistencies                                                            |
+
+| Command                              | Purpose                      | What It Checks                                                                                               |
+|--------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------------------|
+| `./gradlew check -p build-logic`     | Validate Build Configuration | - Checks build script integrity<br>- Verifies build logic configuration                                      |
+| `./gradlew spotlessApply`            | Code Formatting              | - Enforces consistent code style<br>- Automatically formats code                                             |
+| `./gradlew dependencyGuardBaseline`  | Dependency Management        | - Tracks and validates project dependencies<br>- Prevents unexpected dependency changes                      |
+| `./gradlew detekt`                   | Static Code Analysis         | - Performs advanced code quality checks<br>- Identifies potential code smells<br>- Enforces coding standards |
+| `./gradlew build`                    | Complete Build Process       | - Compiles entire project<br>- Runs all configured checks and tests                                          |
+| `./gradlew updateProdReleaseBadging` | App Badging Update           | - Updates application icon and metadata<br>- Ensures consistent app presentation                             |
 
 Or Use the all-in-one script for convenience: `./ci-prebuild.sh` or `ci-prebuild.bat`.
 
