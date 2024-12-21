@@ -31,7 +31,7 @@ Mobile Wallet is an open-source digital financial solution designed to provide a
 - [Commit Style Guide](https://github.com/openMF/mobile-wallet/wiki/Commit-style-guide)
 - [Squashing Commits](https://github.com/openMF/mobile-wallet/wiki/Squashing-Your-Commits)
 
-## Technical Documentation
+### Technical Documentation
 - [Architecture Overview](https://github.com/openMF/mobile-wallet/wiki/Architecture-Overview)
 - [Modularization Overview](https://github.com/openMF/mobile-wallet/wiki/Modularization-Overview)
 
