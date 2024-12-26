@@ -1,40 +1,30 @@
-# **Git Commit Message Style Guide**
+See how a minor change to your commit message style can make you a better programmer.
 
-## Commit Messages
+Format: `<type>(<scope>): <subject>`
 
-### Message Structure
+`<scope>` is optional. If your change is specific to one/two packages, consider adding the scope. Scopes should be brief but recognizable, e.g. `content-docs`, `theme-classic`, `core`
 
-A commit messages consists of three distinct parts separated by a blank line: the title, an optional body and an optional footer. The layout looks like this:
+The various types of commits:
 
-type: subject
+- `feat`: a new API or behavior **for the end user**.
+- `fix`: a bug fix **for the end user**.
+- `docs`: a change to the website or other Markdown documents in our repo.
+- `refactor`: a change to production code that leads to no behavior difference, e.g. splitting files, renaming internal variables, improving code style...
+- `test`: adding missing tests, refactoring tests; no production code change.
+- `chore`: upgrading dependencies, releasing new versions... Chores that are **regularly done** for maintenance purposes.
+- `misc`: anything else that doesn't change production code, yet is not `test` or `chore`. e.g. updating GitHub actions workflow.
 
-body
+Do not get too stressed about PR titles, however. Your PR will be squash-merged and your commit to the `main` branch will get the title of your PR, so commits within a branch don't need to be semantically named. The maintainers will help you get the PR title right, and we also have a PR label system that doesn't equate with the commit message types. Your code is more important than conventions!
 
-footer
+Example:
 
----
-
-The title consists of the type of the message and subject.
-
-### The Type
-
-The type is contained within the title and can be one of these types:
-
-* **feat**: a new feature  
-* **fix**: a bug fix  
-* **docs**: changes to documentation  
-* **style**: formatting, missing semi colons, etc; no code change  
-* **refactor**: refactoring production code  
-* **test**: adding tests, refactoring test; no production code change  
-* **chore**: updating build tasks, package manager configs, etc; no production code change  
-## The Subject
-
-Subjects should be no greater than 50 characters, should begin with a capital letter and do not end with a period.
-
-Use an imperative tone to describe what a commit does, rather than what it did. For example, use change; not changed or changes.
-
-## The Body
-
-Not all commits are complex enough to warrant a body, therefore it is optional and only used when a commit requires a bit of explanation and context. Use the body to explain the what and why of a commit, not the how.
-
-When writing a body, the blank line between the title and the body is required and you should limit the length of each line to no more than 72 characters.
+```
+feat(core): allow overriding of gradle config
+^--^^----^  ^------------^
+|   |       |
+|   |       +-> Summary in present tense. Use lower case not title case!
+|   |
+|   +-> The package(s) that this change affected.
+|
++-------> Type: see above for the list we use.
+```
